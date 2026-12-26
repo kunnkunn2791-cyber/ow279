@@ -1,0 +1,20 @@
+{
+    "fullPackage":  {
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.9/ThuDauMot-v1.10.9-full.zip",
+                        "sha256":  "713be09cd38fdfa01ca7a5bcb44f1ddc578cb387f9ce1059ed67ddcaeb8e1ad7",
+                        "fileSize":  286816808
+                    },
+    "patches":  [
+
+                ],
+    "latestVersion":  "1.10.9",
+    "minimumSupportedVersion":  "1.10.9",
+    "protocolVersion":  15,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.9/ThuDauMot-v1.10.9-full.zip",
+    "sha256":  "713be09cd38fdfa01ca7a5bcb44f1ddc578cb387f9ce1059ed67ddcaeb8e1ad7",
+    "fileSize":  286816808,
+    "releaseNotes":  [
+                         "beta test"
+                     ],
+    "publishedAt":  "2026-12-26T17:45:11Z"
+}
