@@ -1,20 +1,30 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.9/ThuDauMot-v1.10.9-full.zip",
-                        "sha256":  "713be09cd38fdfa01ca7a5bcb44f1ddc578cb387f9ce1059ed67ddcaeb8e1ad7",
-                        "fileSize":  286816808
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.10/ThuDauMot-v1.10.10-full.zip",
+                        "sha256":  "9786780223f21f4996c63a7cac7eadb3952b8516d98dc5f227cb54d0ca78d60e",
+                        "fileSize":  286817019
                     },
     "patches":  [
-
+                    {
+                        "fromVersion":  "1.10.9",
+                        "toVersion":  "1.10.10",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.10/ThuDauMot-patch-1.10.9-to-1.10.10.zip",
+                        "sha256":  "f2d8faac0af20ce003641e7ef0336706ffbb18b0ca8540ca492b9709568ccf0d",
+                        "fileSize":  193819
+                    }
                 ],
-    "latestVersion":  "1.10.9",
-    "minimumSupportedVersion":  "1.10.9",
+    "latestVersion":  "1.10.10",
+    "minimumSupportedVersion":  "1.10.10",
     "protocolVersion":  15,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.9/ThuDauMot-v1.10.9-full.zip",
-    "sha256":  "713be09cd38fdfa01ca7a5bcb44f1ddc578cb387f9ce1059ed67ddcaeb8e1ad7",
-    "fileSize":  286816808,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.10/ThuDauMot-v1.10.10-full.zip",
+    "sha256":  "9786780223f21f4996c63a7cac7eadb3952b8516d98dc5f227cb54d0ca78d60e",
+    "fileSize":  286817019,
     "releaseNotes":  [
-                         "beta test"
+                         "Tăng nhẹ âm lượng tiếng bước chân.",
+                         "Fix vat li toan game.",
+                         "long tieng lai nhan vat",
+                         "tang suc manh nguoi sat",
+                         "fix giat lag ."
                      ],
-    "publishedAt":  "2026-12-26T17:45:11Z"
+    "publishedAt":  "2026-12-26T18:03:25Z"
 }
