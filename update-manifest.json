@@ -1,8 +1,8 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.10/ThuDauMot-v1.10.10-full.zip",
-                        "sha256":  "9786780223f21f4996c63a7cac7eadb3952b8516d98dc5f227cb54d0ca78d60e",
-                        "fileSize":  286817019
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.12.0/ThuDauMot-v1.12.0-full.zip",
+                        "sha256":  "09ba200b7f53eb3b935c7da22ddd4f23575758fff6292d7220dedb4d4261d753",
+                        "fileSize":  321342226
                     },
     "patches":  [
                     {
@@ -11,20 +11,28 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.10/ThuDauMot-patch-1.10.9-to-1.10.10.zip",
                         "sha256":  "f2d8faac0af20ce003641e7ef0336706ffbb18b0ca8540ca492b9709568ccf0d",
                         "fileSize":  193819
+                    },
+                    {
+                        "fromVersion":  "1.10.10",
+                        "toVersion":  "1.12.0",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.12.0/ThuDauMot-patch-1.10.10-to-1.12.0.zip",
+                        "sha256":  "10fb9925bd5df0ffcc950d4de29b23c517d9a8e4dd335d0c0085fcec16f3c18f",
+                        "fileSize":  53908531
                     }
                 ],
-    "latestVersion":  "1.10.10",
-    "minimumSupportedVersion":  "1.10.10",
-    "protocolVersion":  15,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.10/ThuDauMot-v1.10.10-full.zip",
-    "sha256":  "9786780223f21f4996c63a7cac7eadb3952b8516d98dc5f227cb54d0ca78d60e",
-    "fileSize":  286817019,
+    "latestVersion":  "1.12.0",
+    "minimumSupportedVersion":  "1.12.0",
+    "protocolVersion":  17,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.12.0/ThuDauMot-v1.12.0-full.zip",
+    "sha256":  "09ba200b7f53eb3b935c7da22ddd4f23575758fff6292d7220dedb4d4261d753",
+    "fileSize":  321342226,
     "releaseNotes":  [
-                         "Tăng nhẹ âm lượng tiếng bước chân.",
-                         "Fix vat li toan game.",
-                         "long tieng lai nhan vat",
-                         "tang suc manh nguoi sat",
-                         "fix giat lag ."
+                         "Nhân vật mới Muse, chọn ở mục Nhân vật đặc biệt (kỹ năng sẽ có ở bản sau).",
+                         "40 súng mới và phụ kiện ở tiệm vũ khí, dáng cầm súng mới.",
+                         "Nhiệm vụ Giữ Chợ Thủ, đánh trùm Người Máy Hắc Ám.",
+                         "Thêm đường Mỹ Phước - Tân Vạn, quán HIGLANDS, tiệm photo HAU BABY.",
+                         "Xe mới Chiến Mã Xương Lửa, Hắc Ưng Siêu Nạp. Thầy Pháp có chiêu Thiên Ấn.",
+                         "Người đi đường biết sợ súng. Chỉ chơi chung với người cùng bản 1.12.0."
                      ],
-    "publishedAt":  "2026-12-26T18:03:25Z"
+    "publishedAt":  "2026-12-27T13:47:47Z"
 }
