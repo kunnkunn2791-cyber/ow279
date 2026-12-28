@@ -1,8 +1,8 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.12.1/ThuDauMot-v1.12.1-full.zip",
-                        "sha256":  "a8168384db36848b41e8ba39284aaeb3b12e92e350588855c20a56e25b4e7dd6",
-                        "fileSize":  321342669
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.0/ThuDauMot-v1.13.0-full.zip",
+                        "sha256":  "d5449f7eaa157dcb41a55187325375ba366b6ac0719b856480a06667cb1ab3d3",
+                        "fileSize":  351334620
                     },
     "patches":  [
                     {
@@ -25,17 +25,28 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.12.1/ThuDauMot-patch-1.12.0-to-1.12.1.zip",
                         "sha256":  "2435f651c6f1fed5c53fac8c85eebdcbdca4473acc52529700270bab4889ee58",
                         "fileSize":  279044
+                    },
+                    {
+                        "fromVersion":  "1.12.1",
+                        "toVersion":  "1.13.0",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.0/ThuDauMot-patch-1.12.1-to-1.13.0.zip",
+                        "sha256":  "99c8a12bff2fc94e94c6e2c6e952ce4aa439b8bb2cddebe7bc6d2ef54b846ab3",
+                        "fileSize":  44408405
                     }
                 ],
-    "latestVersion":  "1.12.1",
-    "minimumSupportedVersion":  "1.12.1",
-    "protocolVersion":  17,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.12.1/ThuDauMot-v1.12.1-full.zip",
-    "sha256":  "a8168384db36848b41e8ba39284aaeb3b12e92e350588855c20a56e25b4e7dd6",
-    "fileSize":  321342669,
+    "latestVersion":  "1.13.0",
+    "minimumSupportedVersion":  "1.13.0",
+    "protocolVersion":  20,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.0/ThuDauMot-v1.13.0-full.zip",
+    "sha256":  "d5449f7eaa157dcb41a55187325375ba366b6ac0719b856480a06667cb1ab3d3",
+    "fileSize":  351334620,
     "releaseNotes":  [
-                         "Mã quà mới 2712: nhận 10 tỷ, mỗi tài khoản một lần, nhập khi chơi online.",
-                         "Thầy Pháp chép được bộ giáp của thầy pháp khác đang mặc giáp."
+                         "Muse ngoại hình mới, đủ bộ kỹ năng.",
+                         "Quốc lộ 51 và thành phố Vũng Tàu.",
+                         "Nhiệm vụ mới: Lỗ Hổng Trên Sông Sài Gòn, hai trùm bay.",
+                         "H2 có nitro (giữ Alt trái), 11 nón bảo hiểm mới, động tác lên/xuống xe.",
+                         "Menu súng, ống ngắm mới; sửa lỗi đạn khi chơi online.",
+                         "Chỉ chơi chung với người cùng bản 1.13.0."
                      ],
-    "publishedAt":  "2026-12-27T15:27:22Z"
+    "publishedAt":  "2026-12-28T12:45:39Z"
 }
