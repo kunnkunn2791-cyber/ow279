@@ -1,8 +1,8 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.0/ThuDauMot-v1.13.0-full.zip",
-                        "sha256":  "d5449f7eaa157dcb41a55187325375ba366b6ac0719b856480a06667cb1ab3d3",
-                        "fileSize":  351334620
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.1/ThuDauMot-v1.13.1-full.zip",
+                        "sha256":  "b5b4f96dfdc2ff2292de39ba59927763666091a867cf6768dd548d0350799cd9",
+                        "fileSize":  595704617
                     },
     "patches":  [
                     {
@@ -32,21 +32,28 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.0/ThuDauMot-patch-1.12.1-to-1.13.0.zip",
                         "sha256":  "99c8a12bff2fc94e94c6e2c6e952ce4aa439b8bb2cddebe7bc6d2ef54b846ab3",
                         "fileSize":  44408405
+                    },
+                    {
+                        "fromVersion":  "1.13.0",
+                        "toVersion":  "1.13.1",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.1/ThuDauMot-patch-1.13.0-to-1.13.1.zip",
+                        "sha256":  "280a6a286488f7671a675b703140977036650a3a2e6bd96d96511ef0c30a90ae",
+                        "fileSize":  317451941
                     }
                 ],
-    "latestVersion":  "1.13.0",
-    "minimumSupportedVersion":  "1.13.0",
-    "protocolVersion":  20,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.0/ThuDauMot-v1.13.0-full.zip",
-    "sha256":  "d5449f7eaa157dcb41a55187325375ba366b6ac0719b856480a06667cb1ab3d3",
-    "fileSize":  351334620,
+    "latestVersion":  "1.13.1",
+    "minimumSupportedVersion":  "1.13.1",
+    "protocolVersion":  31,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.1/ThuDauMot-v1.13.1-full.zip",
+    "sha256":  "b5b4f96dfdc2ff2292de39ba59927763666091a867cf6768dd548d0350799cd9",
+    "fileSize":  595704617,
     "releaseNotes":  [
                          "Muse ngoại hình mới, đủ bộ kỹ năng.",
                          "Quốc lộ 51 và thành phố Vũng Tàu.",
                          "Nhiệm vụ mới: Lỗ Hổng Trên Sông Sài Gòn, hai trùm bay.",
                          "H2 có nitro (giữ Alt trái), 11 nón bảo hiểm mới, động tác lên/xuống xe.",
                          "Menu súng, ống ngắm mới; sửa lỗi đạn khi chơi online.",
-                         "Chỉ chơi chung với người cùng bản 1.13.0."
+                         "Chỉ chơi chung với người cùng bản 1.13.0. Do hoa gta 4 beta"
                      ],
-    "publishedAt":  "2026-12-28T12:45:39Z"
+    "publishedAt":  "2026-12-29T13:19:08Z"
 }
