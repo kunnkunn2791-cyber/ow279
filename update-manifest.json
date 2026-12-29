@@ -1,8 +1,8 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.1/ThuDauMot-v1.13.1-full.zip",
-                        "sha256":  "b5b4f96dfdc2ff2292de39ba59927763666091a867cf6768dd548d0350799cd9",
-                        "fileSize":  595704617
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.2/ThuDauMot-v1.13.2-full.zip",
+                        "sha256":  "45c9961a88c859af4a4512e652063bd68d5ed729b896b02803fb55bb8c021a47",
+                        "fileSize":  614972547
                     },
     "patches":  [
                     {
@@ -39,21 +39,28 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.1/ThuDauMot-patch-1.13.0-to-1.13.1.zip",
                         "sha256":  "280a6a286488f7671a675b703140977036650a3a2e6bd96d96511ef0c30a90ae",
                         "fileSize":  317451941
+                    },
+                    {
+                        "fromVersion":  "1.13.1",
+                        "toVersion":  "1.13.2",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.2/ThuDauMot-patch-1.13.1-to-1.13.2.zip",
+                        "sha256":  "c300a1165dffd89df47c0d6bd1d9ae34ede40033cf27db2da1a53dc42cd2cd89",
+                        "fileSize":  21350813
                     }
                 ],
-    "latestVersion":  "1.13.1",
-    "minimumSupportedVersion":  "1.13.1",
+    "latestVersion":  "1.13.2",
+    "minimumSupportedVersion":  "1.13.2",
     "protocolVersion":  31,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.1/ThuDauMot-v1.13.1-full.zip",
-    "sha256":  "b5b4f96dfdc2ff2292de39ba59927763666091a867cf6768dd548d0350799cd9",
-    "fileSize":  595704617,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.2/ThuDauMot-v1.13.2-full.zip",
+    "sha256":  "45c9961a88c859af4a4512e652063bd68d5ed729b896b02803fb55bb8c021a47",
+    "fileSize":  614972547,
     "releaseNotes":  [
-                         "Muse ngoại hình mới, đủ bộ kỹ năng.",
-                         "Quốc lộ 51 và thành phố Vũng Tàu.",
-                         "Nhiệm vụ mới: Lỗ Hổng Trên Sông Sài Gòn, hai trùm bay.",
-                         "H2 có nitro (giữ Alt trái), 11 nón bảo hiểm mới, động tác lên/xuống xe.",
-                         "Menu súng, ống ngắm mới; sửa lỗi đạn khi chơi online.",
-                         "Chỉ chơi chung với người cùng bản 1.13.0. Do hoa gta 4 beta"
+                         "Màn hình mở game mới: video đội 4 nhân vật, bấm Esc để bỏ qua.",
+                         "Menu mới: video làm nền, nút sáng khi rê chuột, chuyển trang mượt.",
+                         "Giao thông: giữ làn, xi-nhan, còi, người đi bộ qua vạch.",
+                         "Kênh radio mới \"Remix Đất Thủ\" với 10 bài.",
+                         "Sửa H2 lệch khi hư; skill đã trúng được người đi xe máy.",
+                         "Chỉ chơi chung với người cùng bản 1.13.2."
                      ],
-    "publishedAt":  "2026-12-29T13:19:08Z"
+    "publishedAt":  "2026-12-29T15:45:49Z"
 }
