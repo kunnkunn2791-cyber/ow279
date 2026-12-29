@@ -1,17 +1,10 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.2/ThuDauMot-v1.13.2-full.zip",
-                        "sha256":  "45c9961a88c859af4a4512e652063bd68d5ed729b896b02803fb55bb8c021a47",
-                        "fileSize":  614972547
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.3/ThuDauMot-v1.13.3-full.zip",
+                        "sha256":  "0b486c75b253c415696907f85eca9a5ad056641af50b2dbdf97605202329797c",
+                        "fileSize":  614977102
                     },
     "patches":  [
-                    {
-                        "fromVersion":  "1.10.9",
-                        "toVersion":  "1.10.10",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.10.10/ThuDauMot-patch-1.10.9-to-1.10.10.zip",
-                        "sha256":  "f2d8faac0af20ce003641e7ef0336706ffbb18b0ca8540ca492b9709568ccf0d",
-                        "fileSize":  193819
-                    },
                     {
                         "fromVersion":  "1.10.10",
                         "toVersion":  "1.12.0",
@@ -46,21 +39,28 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.2/ThuDauMot-patch-1.13.1-to-1.13.2.zip",
                         "sha256":  "c300a1165dffd89df47c0d6bd1d9ae34ede40033cf27db2da1a53dc42cd2cd89",
                         "fileSize":  21350813
+                    },
+                    {
+                        "fromVersion":  "1.13.2",
+                        "toVersion":  "1.13.3",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.3/ThuDauMot-patch-1.13.2-to-1.13.3.zip",
+                        "sha256":  "d9c62be23cbe56a5274ced3a8f0010e6e9b11e5fbdda6c15a7d90ff5d40bb202",
+                        "fileSize":  1269634
                     }
                 ],
-    "latestVersion":  "1.13.2",
-    "minimumSupportedVersion":  "1.13.2",
-    "protocolVersion":  31,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.2/ThuDauMot-v1.13.2-full.zip",
-    "sha256":  "45c9961a88c859af4a4512e652063bd68d5ed729b896b02803fb55bb8c021a47",
-    "fileSize":  614972547,
+    "latestVersion":  "1.13.3",
+    "minimumSupportedVersion":  "1.13.3",
+    "protocolVersion":  32,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.3/ThuDauMot-v1.13.3-full.zip",
+    "sha256":  "0b486c75b253c415696907f85eca9a5ad056641af50b2dbdf97605202329797c",
+    "fileSize":  614977102,
     "releaseNotes":  [
-                         "Màn hình mở game mới: video đội 4 nhân vật, bấm Esc để bỏ qua.",
-                         "Menu mới: video làm nền, nút sáng khi rê chuột, chuyển trang mượt.",
-                         "Giao thông: giữ làn, xi-nhan, còi, người đi bộ qua vạch.",
-                         "Kênh radio mới \"Remix Đất Thủ\" với 10 bài.",
-                         "Sửa H2 lệch khi hư; skill đã trúng được người đi xe máy.",
-                         "Chỉ chơi chung với người cùng bản 1.13.2."
+                         "Bị thương không đi chậm; gặp quái dân quăng xe chạy, đường vắng xe.",
+                         "Nhiệm vụ: trời u ám, nhạc gay cấn, NPC chỉ hét và thì thầm.",
+                         "Thêm băng gạc ở shop súng, trạm sạc điện thoại ở quán KANG.",
+                         "Muse có lại vòng sáng dưới chân khi giữ Shift.",
+                         "Online: 5 tỷ mỗi ngày, sửa lỗi vào lại phòng mất tiền cũ.",
+                         "Chỉ chơi chung với người cùng bản 1.13.3."
                      ],
-    "publishedAt":  "2026-12-29T15:45:49Z"
+    "publishedAt":  "2026-12-29T17:23:07Z"
 }
