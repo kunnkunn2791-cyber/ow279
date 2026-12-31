@@ -1,17 +1,10 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.22/ThuDauMot-v1.13.22-full.zip",
-                        "sha256":  "4f9cbe4ac0ac2cdd00cd62f046c56607f57d2f1255f02e735d2a9e61f6c05483",
-                        "fileSize":  669786854
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.29/ThuDauMot-v1.13.29-full.zip",
+                        "sha256":  "90ba1f8b7d5819b6073c806ffff5cf95c5c2c43d76b956a2c7351bda7b28b89e",
+                        "fileSize":  688978313
                     },
     "patches":  [
-                    {
-                        "fromVersion":  "1.12.1",
-                        "toVersion":  "1.13.0",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.0/ThuDauMot-patch-1.12.1-to-1.13.0.zip",
-                        "sha256":  "99c8a12bff2fc94e94c6e2c6e952ce4aa439b8bb2cddebe7bc6d2ef54b846ab3",
-                        "fileSize":  44408405
-                    },
                     {
                         "fromVersion":  "1.13.0",
                         "toVersion":  "1.13.1",
@@ -46,20 +39,28 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.22/ThuDauMot-patch-1.13.21-to-1.13.22.zip",
                         "sha256":  "eb6491c52cb118138ad868bfdca70a4364282585f2599e1cff76e15cff9f6ac3",
                         "fileSize":  42947471
+                    },
+                    {
+                        "fromVersion":  "1.13.22",
+                        "toVersion":  "1.13.29",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.29/ThuDauMot-patch-1.13.22-to-1.13.29.zip",
+                        "sha256":  "7adf831b2c948c4309688a3a522c0b1a633cc77fbc6d2e9598be888ac2d3f60b",
+                        "fileSize":  35544033
                     }
                 ],
-    "latestVersion":  "1.13.22",
-    "minimumSupportedVersion":  "1.13.22",
-    "protocolVersion":  44,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.22/ThuDauMot-v1.13.22-full.zip",
-    "sha256":  "4f9cbe4ac0ac2cdd00cd62f046c56607f57d2f1255f02e735d2a9e61f6c05483",
-    "fileSize":  669786854,
+    "latestVersion":  "1.13.29",
+    "minimumSupportedVersion":  "1.13.29",
+    "protocolVersion":  52,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.29/ThuDauMot-v1.13.29-full.zip",
+    "sha256":  "90ba1f8b7d5819b6073c806ffff5cf95c5c2c43d76b956a2c7351bda7b28b89e",
+    "fileSize":  688978313,
     "releaseNotes":  [
-                         "Tối ưu đồ họa, đa dạng hóa các vật phẩm",
-                         "Nhà, đường, vỉa hè có bề mặt chi tiết hơn; trời, sương và bóng chân tường chỉnh lại.",
-                         "Việt Nam hơn ...................",
-                         "Mở rộng map thêm 500km",
-                         "Cả đội phải dùng cùng bản 1.13.22."
+                         "Thêm nhiệm vụ mới",
+                         "Thêm Big C",
+                         "Tối ưu đồ họa, cải thiện FPS",
+                         "Thêm kho súng",
+                         "Sạc giáp ở đâu cũng được",
+                         "Cả đội phải dùng cùng bản 1.13.29."
                      ],
-    "publishedAt":  "2026-12-30T16:35:51Z"
+    "publishedAt":  "2026-12-31T14:37:22Z"
 }
