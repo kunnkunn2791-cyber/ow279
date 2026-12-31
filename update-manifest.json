@@ -1,17 +1,10 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.29/ThuDauMot-v1.13.29-full.zip",
-                        "sha256":  "90ba1f8b7d5819b6073c806ffff5cf95c5c2c43d76b956a2c7351bda7b28b89e",
-                        "fileSize":  688978313
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.30/ThuDauMot-v1.13.30-full.zip",
+                        "sha256":  "b3a8e0724998cdbc36e066617e55a28f952deb0d60d74f5627825bf191a83c14",
+                        "fileSize":  692342815
                     },
     "patches":  [
-                    {
-                        "fromVersion":  "1.13.0",
-                        "toVersion":  "1.13.1",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.1/ThuDauMot-patch-1.13.0-to-1.13.1.zip",
-                        "sha256":  "280a6a286488f7671a675b703140977036650a3a2e6bd96d96511ef0c30a90ae",
-                        "fileSize":  317451941
-                    },
                     {
                         "fromVersion":  "1.13.1",
                         "toVersion":  "1.13.2",
@@ -46,21 +39,25 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.29/ThuDauMot-patch-1.13.22-to-1.13.29.zip",
                         "sha256":  "7adf831b2c948c4309688a3a522c0b1a633cc77fbc6d2e9598be888ac2d3f60b",
                         "fileSize":  35544033
+                    },
+                    {
+                        "fromVersion":  "1.13.29",
+                        "toVersion":  "1.13.30",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.30/ThuDauMot-patch-1.13.29-to-1.13.30.zip",
+                        "sha256":  "d9890f7bacea5989dec672f21b1db696c1788fa9f8c0cf4c83afd593ec9b8a5a",
+                        "fileSize":  4849512
                     }
                 ],
-    "latestVersion":  "1.13.29",
-    "minimumSupportedVersion":  "1.13.29",
-    "protocolVersion":  52,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.29/ThuDauMot-v1.13.29-full.zip",
-    "sha256":  "90ba1f8b7d5819b6073c806ffff5cf95c5c2c43d76b956a2c7351bda7b28b89e",
-    "fileSize":  688978313,
+    "latestVersion":  "1.13.30",
+    "minimumSupportedVersion":  "1.13.30",
+    "protocolVersion":  53,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.30/ThuDauMot-v1.13.30-full.zip",
+    "sha256":  "b3a8e0724998cdbc36e066617e55a28f952deb0d60d74f5627825bf191a83c14",
+    "fileSize":  692342815,
     "releaseNotes":  [
-                         "Thêm nhiệm vụ mới",
-                         "Thêm Big C",
-                         "Tối ưu đồ họa, cải thiện FPS",
-                         "Thêm kho súng",
-                         "Sạc giáp ở đâu cũng được",
-                         "Cả đội phải dùng cùng bản 1.13.29."
+                         "Nhiệm vụ mới: Võ Sư Đất Thủ Hắc Hóa (bờ sông Bạch Đằng, 1-4 người)",
+                         "Sự kiện Tết 2027",
+                         "Cả đội phải dùng cùng bản 1.13.30."
                      ],
-    "publishedAt":  "2026-12-31T14:37:22Z"
+    "publishedAt":  "2026-12-31T16:23:11Z"
 }
