@@ -1,0 +1,329 @@
+{
+ "mission": {
+  "id": "bien_quy_240",
+  "title": "Biển Quỷ 240 Con [ĐỊA NGỤC, 1-4 người]",
+  "giver": "Ông từ giữ miếu",
+  "brief": "Quỷ kéo cả bầy lên bờ sông. Trụ qua mười đợt, đợt cuối hạ ba Thần Chết!",
+  "start": "walk:R,NE1,0.36,1",
+  "color": "8B0000",
+  "reward": 100000000,
+  "thanks": "Sạch bóng quỷ. Con đúng là gan thiệt!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Sống sót qua Biển Quỷ",
+    "at": "walk:R,NE1,0.5,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu. Vô rồi là khó ra!",
+    "waves": [
+     {
+      "say": "Đợt 1/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_soi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "nhen_con",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 2/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "cung_thu",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "xuong_binh",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "phap_su",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 3/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 2,
+        "hp": 10,
+        "damage": 2.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Chằn Tinh Đầu Đàn"
+       },
+       {
+        "type": "mang_xa",
+        "count": 7,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_ca_rong",
+        "count": 7,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "xac_khau",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 4/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_soi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "nhen_con",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 5/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "cung_thu",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "xuong_binh",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "phap_su",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 6/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 2,
+        "hp": 10,
+        "damage": 2.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Chằn Tinh Đầu Đàn"
+       },
+       {
+        "type": "mang_xa",
+        "count": 7,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_ca_rong",
+        "count": 7,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "xac_khau",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 7/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_soi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "nhen_con",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 8/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "cung_thu",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "xuong_binh",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "phap_su",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 9/10: biển quỷ tràn tới!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 2,
+        "hp": 10,
+        "damage": 2.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Chằn Tinh Đầu Đàn"
+       },
+       {
+        "type": "mang_xa",
+        "count": 7,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_ca_rong",
+        "count": 7,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "xac_khau",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt cuối: ba Thần Chết cùng xuất hiện!",
+      "mobs": [
+       {
+        "type": "than_chet",
+        "count": 3,
+        "hp": 40,
+        "damage": 2.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Thần Chết"
+       },
+       {
+        "type": "chan_tinh",
+        "count": 3,
+        "hp": 15,
+        "damage": 2.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Chằn Tinh"
+       },
+       {
+        "type": "quy_doi",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_soi",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "nhen_con",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.2
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": []
+}
