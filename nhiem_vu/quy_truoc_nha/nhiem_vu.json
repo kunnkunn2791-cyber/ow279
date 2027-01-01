@@ -1,0 +1,123 @@
+{
+ "mission": {
+  "id": "quy_truoc_nha",
+  "title": "Quỷ Tràn Trước Nhà [KHÓ, 1-4 người]",
+  "giver": "Ông từ giữ miếu",
+  "brief": "Quỷ kéo tới tận chỗ xuất phát. Đứng lại đánh hết năm đợt!",
+  "start": "poi:Spawn,8",
+  "color": "8B0000",
+  "reward": 50000000,
+  "thanks": "Xóm mình yên rồi!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Tới dấu mục tiêu gần chỗ xuất phát rồi đánh hết quỷ",
+    "at": "poi:Spawn,12",
+    "radius": 3,
+    "say": "Chạy tới dấu đỏ là quỷ ra liền!",
+    "waves": [
+     {
+      "say": "Đợt 1: quỷ đói bu tới!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 16,
+        "hp": 2,
+        "damage": 1.4,
+        "speed": 1.25
+       }
+      ]
+     },
+     {
+      "say": "Đợt 2: bầy ma sói!",
+      "mobs": [
+       {
+        "type": "ma_soi",
+        "count": 10,
+        "hp": 2.5,
+        "damage": 1.6,
+        "speed": 1.2
+       },
+       {
+        "type": "nhen_con",
+        "count": 10,
+        "hp": 2,
+        "damage": 1.4,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 3: xương binh và cung thủ!",
+      "mobs": [
+       {
+        "type": "xuong_binh",
+        "count": 12,
+        "hp": 2.5,
+        "damage": 1.5,
+        "speed": 1.2
+       },
+       {
+        "type": "cung_thu",
+        "count": 8,
+        "hp": 2.5,
+        "damage": 1.5,
+        "speed": 1.1
+       }
+      ]
+     },
+     {
+      "say": "Đợt 4: Chằn Tinh phá cửa!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 2,
+        "hp": 8,
+        "damage": 2,
+        "speed": 1.15,
+        "boss": true,
+        "name": "Chằn Tinh"
+       },
+       {
+        "type": "xac_khau",
+        "count": 12,
+        "hp": 2.5,
+        "damage": 1.6,
+        "speed": 1.25
+       }
+      ]
+     },
+     {
+      "say": "Đợt cuối: Thần Chết tới đòi mạng!",
+      "mobs": [
+       {
+        "type": "than_chet",
+        "count": 1,
+        "hp": 25,
+        "damage": 2.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Thần Chết"
+       },
+       {
+        "type": "ma_ca_rong",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.7,
+        "speed": 1.2
+       },
+       {
+        "type": "ma_soi",
+        "count": 8,
+        "hp": 2.5,
+        "damage": 1.6,
+        "speed": 1.25
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": []
+}
