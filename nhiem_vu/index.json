@@ -16,6 +16,14 @@
    "sha256": "997c1954ef406d4b012f874f9f84c705389ca14db0a7308fdbd1084ef46d439d",
    "size": 3006,
    "minVersion": "1.13.47"
+  },
+  {
+   "id": "quy_truoc_nha",
+   "title": "Quỷ Tràn Trước Nhà [KHÓ, 1-4 người]",
+   "url": "quy_truoc_nha/nhiem_vu.json",
+   "sha256": "2dce0356aa85a1b6a35af3524b93439f5ac7d3cb20174e113defddc001c11f85",
+   "size": 2482,
+   "minVersion": "1.13.47"
   }
  ]
 }
