@@ -2,6 +2,14 @@
  "schema": 1,
  "missions": [
   {
+   "id": "bien_quy_240",
+   "title": "Biển Quỷ 240 Con [ĐỊA NGỤC, 1-4 người]",
+   "url": "bien_quy_240/nhiem_vu.json",
+   "sha256": "e38fedece0ea776cfcada1a04cd09dba4f9170de3fd532af880d4f7e07e439af",
+   "size": 6376,
+   "minVersion": "1.13.47"
+  },
+  {
    "id": "cuu_tang_dia_nguc",
    "title": "Cửu Tầng Địa Ngục [ĐỊA NGỤC, 1-4 người]",
    "url": "cuu_tang_dia_nguc/nhiem_vu.json",
