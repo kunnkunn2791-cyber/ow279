@@ -1,0 +1,149 @@
+{
+ "mission": {
+  "id": "cuu_tang_dia_nguc",
+  "title": "Cửu Tầng Địa Ngục [ĐỊA NGỤC, 1-4 người]",
+  "giver": "Ông từ giữ miếu",
+  "brief": "Cửa ngục nứt bên bờ sông. Giữ mạng qua sáu đợt rồi hạ Thần Chết!",
+  "start": "walk:R,NE1,0.36,1",
+  "color": "8B0000",
+  "reward": 60000000,
+  "thanks": "Cửa ngục đóng lại rồi. Con đúng là gan thiệt!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Sống sót qua Cửu Tầng Địa Ngục",
+    "at": "walk:R,NE1,0.5,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu. Vô rồi là khó ra!",
+    "waves": [
+     {
+      "say": "Đợt 1: quỷ đói tràn lên!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 14,
+        "hp": 2.5,
+        "damage": 1.6,
+        "speed": 1.25
+       }
+      ]
+     },
+     {
+      "say": "Đợt 2: bầy ma sói!",
+      "mobs": [
+       {
+        "type": "ma_soi",
+        "count": 8,
+        "hp": 2.5,
+        "damage": 1.8,
+        "speed": 1.2
+       },
+       {
+        "type": "nhen_con",
+        "count": 8,
+        "hp": 2,
+        "damage": 1.6,
+        "speed": 1.15
+       }
+      ]
+     },
+     {
+      "say": "Đợt 3: cung thủ xương bắn lén!",
+      "mobs": [
+       {
+        "type": "cung_thu",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.1
+       },
+       {
+        "type": "xuong_binh",
+        "count": 10,
+        "hp": 3,
+        "damage": 1.7,
+        "speed": 1.25
+       }
+      ]
+     },
+     {
+      "say": "Đợt 4: phù thủy và mãng xà!",
+      "mobs": [
+       {
+        "type": "phap_su",
+        "count": 5,
+        "hp": 3.5,
+        "damage": 1.8,
+        "speed": 1.1
+       },
+       {
+        "type": "mang_xa",
+        "count": 5,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.15
+       },
+       {
+        "type": "ma_ca_rong",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.9,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "Đợt 5: hai Chằn Tinh canh ngục!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 2,
+        "hp": 6,
+        "damage": 2,
+        "speed": 1.15,
+        "boss": true,
+        "name": "Chằn Tinh Canh Ngục"
+       },
+       {
+        "type": "xac_khau",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.3
+       }
+      ]
+     },
+     {
+      "say": "Đợt 6: THẦN CHẾT đích thân tới!",
+      "mobs": [
+       {
+        "type": "than_chet",
+        "count": 1,
+        "hp": 25,
+        "damage": 2.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Thần Chết"
+       },
+       {
+        "type": "ma_soi",
+        "count": 6,
+        "hp": 3,
+        "damage": 2,
+        "speed": 1.25
+       },
+       {
+        "type": "cung_thu",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.8,
+        "speed": 1.1
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": []
+}
