@@ -1,0 +1,13 @@
+{
+ "schema": 1,
+ "missions": [
+  {
+   "id": "cuu_tang_dia_nguc",
+   "title": "Cửu Tầng Địa Ngục [ĐỊA NGỤC, 1-4 người]",
+   "url": "cuu_tang_dia_nguc/nhiem_vu.json",
+   "sha256": "997c1954ef406d4b012f874f9f84c705389ca14db0a7308fdbd1084ef46d439d",
+   "size": 3006,
+   "minVersion": "1.13.47"
+  }
+ ]
+}
