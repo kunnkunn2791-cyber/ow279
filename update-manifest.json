@@ -1,17 +1,10 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.30/ThuDauMot-v1.13.30-full.zip",
-                        "sha256":  "b3a8e0724998cdbc36e066617e55a28f952deb0d60d74f5627825bf191a83c14",
-                        "fileSize":  692342815
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/ThuDauMot-v1.13.47-full.zip",
+                        "sha256":  "2886cbc5c997176a2bfb500ddce4e02275b6de55cfe491c25385a4131e915228",
+                        "fileSize":  745600451
                     },
     "patches":  [
-                    {
-                        "fromVersion":  "1.13.1",
-                        "toVersion":  "1.13.2",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.2/ThuDauMot-patch-1.13.1-to-1.13.2.zip",
-                        "sha256":  "c300a1165dffd89df47c0d6bd1d9ae34ede40033cf27db2da1a53dc42cd2cd89",
-                        "fileSize":  21350813
-                    },
                     {
                         "fromVersion":  "1.13.2",
                         "toVersion":  "1.13.3",
@@ -46,18 +39,37 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.30/ThuDauMot-patch-1.13.29-to-1.13.30.zip",
                         "sha256":  "d9890f7bacea5989dec672f21b1db696c1788fa9f8c0cf4c83afd593ec9b8a5a",
                         "fileSize":  4849512
+                    },
+                    {
+                        "fromVersion":  "1.13.30",
+                        "toVersion":  "1.13.47",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/ThuDauMot-patch-1.13.30-to-1.13.47.zip",
+                        "sha256":  "2bec637d0e3bc9b8673219b08666e8fdc0bb2db460505fa96e4a14425a328b6f",
+                        "fileSize":  108044521
                     }
                 ],
-    "latestVersion":  "1.13.30",
-    "minimumSupportedVersion":  "1.13.30",
-    "protocolVersion":  53,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.30/ThuDauMot-v1.13.30-full.zip",
-    "sha256":  "b3a8e0724998cdbc36e066617e55a28f952deb0d60d74f5627825bf191a83c14",
-    "fileSize":  692342815,
+    "manualPatches":  [
+                          {
+                              "fromVersion":  "1.13.30",
+                              "toVersion":  "1.13.47",
+                              "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/GTA-TDM-Patch-1.13.47.exe",
+                              "sha256":  "db978e523030d132c5e42f99676d440104265cf50c5b9631c4714439d2215bcf",
+                              "fileSize":  108127001
+                          }
+                      ],
+    "latestVersion":  "1.13.47",
+    "minimumSupportedVersion":  "1.13.47",
+    "protocolVersion":  63,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/ThuDauMot-v1.13.47-full.zip",
+    "sha256":  "2886cbc5c997176a2bfb500ddce4e02275b6de55cfe491c25385a4131e915228",
+    "fileSize":  745600451,
     "releaseNotes":  [
-                         "Nhiệm vụ mới: Võ Sư Đất Thủ Hắc Hóa (bờ sông Bạch Đằng, 1-4 người)",
-                         "Sự kiện Tết 2027",
-                         "Cả đội phải dùng cùng bản 1.13.30."
+                         "Jane tóc tết xanh hai bím dài sau lưng, đổi kiểu tóc trong menu",
+                         "Z1000 xanh lá đen hầm hố, biển số Việt Nam vào cửa hàng xe",
+                         "Nhiệm vụ mới tải trực tiếp, thông báo chơi ngay không cần cập nhật game",
+                         "Quái chạy khắp thành phố, bản đồ chỉ vị trí quái xa",
+                         "Biểu tượng bắn trúng, tâm súng giật và đỏ khi bắn trúng địch",
+                         "Phản chiếu mặt đường ướt mọi thời tiết, đường phố nới rộng thoáng hơn"
                      ],
-    "publishedAt":  "2026-12-31T16:23:11Z"
+    "publishedAt":  "2027-01-01T14:24:39Z"
 }
