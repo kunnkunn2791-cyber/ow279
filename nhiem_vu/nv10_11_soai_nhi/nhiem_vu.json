@@ -1,0 +1,111 @@
+{
+ "mission": {
+  "unlock": "soai_nhi",
+  "id": "nv10_11_soai_nhi",
+  "title": "Giải Cứu Soái Nhi [KHÓ, 1-4 người]",
+  "giver": "Jane",
+  "brief": "Em song sinh của chị bị bóng ma nhốt trong trận pháp giữa khu phố. Cứu được em, em sẽ theo bạn!",
+  "start": "walk:R,NW1,0.3,1",
+  "color": "40E0FF",
+  "reward": 100000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Giải Cứu Soái Nhi",
+    "at": "walk:R,NW1,0.37,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "dem",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Lính canh trận pháp xông ra!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 14,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.25,
+        "tint": "60E0FF"
+       },
+       {
+        "type": "xuong_binh",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.3,
+        "speed": 1.2,
+        "tint": "60E0FF"
+       }
+      ]
+     },
+     {
+      "say": "Đám oan hồn giữ trận!",
+      "mobs": [
+       {
+        "type": "ma_nu",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "80F0FF"
+       },
+       {
+        "type": "phap_su",
+        "count": 5,
+        "hp": 3,
+        "damage": 1.4,
+        "speed": 1.1,
+        "tint": "80F0FF"
+       }
+      ]
+     },
+     {
+      "say": "BÓNG MA SONG SINH hiện nguyên hình!",
+      "mobs": [
+       {
+        "type": "phap_su",
+        "count": 1,
+        "hp": 40,
+        "damage": 1.5,
+        "speed": 1.25,
+        "boss": true,
+        "name": "Bóng Ma Song Sinh",
+        "look": "ma_nu",
+        "size": 3.8,
+        "tint": "30D8FF"
+       },
+       {
+        "type": "chan_tinh",
+        "count": 1,
+        "hp": 7,
+        "damage": 1.4,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Hộ Pháp Trận",
+        "look": "vampire_chua",
+        "size": 1.8,
+        "tint": "3080FF"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 555312,
+   "sha256": "d000b5f778fc3ebf53be3d96906e1b341c0db9cae137f58f2a796b0567a851d0"
+  },
+  {
+   "name": "the.jpg",
+   "size": 65164,
+   "sha256": "025e6be9562fefdcfcb6ab1ce18c6a319c2ae6af46ddbcf3ea8a0810c7b3a3fe"
+  }
+ ]
+}
