@@ -1,0 +1,98 @@
+{
+ "mission": {
+  "id": "nv10_03_nu_hoang_bang",
+  "title": "Nữ Hoàng Băng Giá [KHÓ, 1-4 người]",
+  "giver": "Chị quản lý siêu thị",
+  "brief": "Giữa trưa mà siêu thị đóng băng. Nữ Hoàng Băng đang ngự trước cửa!",
+  "start": "walk:R,W1,0.44,-1",
+  "color": "7FE8FF",
+  "reward": 65000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Nữ Hoàng Băng Giá",
+    "at": "walk:R,W1,0.51,-1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "lanh",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Quỷ tuyết tràn ra khỏi kho lạnh!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 14,
+        "hp": 2.5,
+        "damage": 1.3,
+        "speed": 1.15,
+        "tint": "A0E0FF"
+       }
+      ]
+     },
+     {
+      "say": "Lính canh băng!",
+      "mobs": [
+       {
+        "type": "xuong_binh",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "A0E0FF"
+       },
+       {
+        "type": "cung_thu",
+        "count": 6,
+        "hp": 2.5,
+        "damage": 1.3,
+        "speed": 1.1,
+        "tint": "A0E0FF"
+       }
+      ]
+     },
+     {
+      "say": "NỮ HOÀNG BĂNG giáng lâm!",
+      "mobs": [
+       {
+        "type": "phap_su",
+        "count": 1,
+        "hp": 35,
+        "damage": 1.4,
+        "speed": 1.1,
+        "boss": true,
+        "name": "Nữ Hoàng Băng",
+        "look": "ma_nu",
+        "size": 4.5,
+        "tint": "8FD8FF"
+       },
+       {
+        "type": "xuong_binh",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.3,
+        "speed": 1.2,
+        "tint": "A0E0FF"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 1878363,
+   "sha256": "9b49f3f131df6496c4812a517986b10fe508377e42971a578861a94e007173f0"
+  },
+  {
+   "name": "the.jpg",
+   "size": 249366,
+   "sha256": "d3c93cec261fd616d52928db5a73a080cd46c92661ebd35ac138db405ef264bf"
+  }
+ ]
+}
