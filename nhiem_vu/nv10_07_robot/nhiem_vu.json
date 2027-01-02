@@ -1,0 +1,101 @@
+{
+ "mission": {
+  "id": "nv10_07_robot",
+  "title": "Người Sắt Nổi Loạn [KHÓ, 1-4 người]",
+  "giver": "Kỹ sư Khang",
+  "brief": "Cỗ máy khổng lồ ở tòa tháp kính mất lệnh điều khiển. Hạ nó trước khi nó đạp sập khu trung tâm!",
+  "start": "walk:E1,E2,0.42,-1",
+  "color": "00BFFF",
+  "reward": 90000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Người Sắt Nổi Loạn",
+    "at": "walk:E1,E2,0.49,-1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "dem",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Máy canh đời cũ bật dậy!",
+      "mobs": [
+       {
+        "type": "xuong_binh",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.3,
+        "speed": 1.2,
+        "look": "giap_si",
+        "tint": "90B0D0"
+       }
+      ]
+     },
+     {
+      "say": "Tháp bắn tỉa tự động!",
+      "mobs": [
+       {
+        "type": "cung_thu",
+        "count": 10,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.1,
+        "tint": "80D0FF"
+       },
+       {
+        "type": "xuong_binh",
+        "count": 4,
+        "hp": 3,
+        "damage": 1.3,
+        "speed": 1.2,
+        "look": "giap_si",
+        "tint": "90B0D0"
+       }
+      ]
+     },
+     {
+      "say": "NGƯỜI SẮT KHỔNG LỒ! Đầu là chỗ yếu!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 1,
+        "hp": 14,
+        "damage": 1.6,
+        "speed": 1.15,
+        "boss": true,
+        "name": "Người Sắt",
+        "look": "giap_si",
+        "size": 3.2,
+        "tint": "80A8E0",
+        "armor": 0.6
+       },
+       {
+        "type": "cung_thu",
+        "count": 6,
+        "hp": 2.5,
+        "damage": 1.3,
+        "speed": 1.1,
+        "tint": "80D0FF"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 1675909,
+   "sha256": "3b793ed60b0cb7165ce104c48ec42fdd072da562411a6978095fd23e3481d09e"
+  },
+  {
+   "name": "the.jpg",
+   "size": 209256,
+   "sha256": "c12e4e4054c41b93d988b07fab1136a29f591d1dc1c31e2b07e14bb268b9c8f5"
+  }
+ ]
+}
