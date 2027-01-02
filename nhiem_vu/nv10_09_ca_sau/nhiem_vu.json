@@ -1,0 +1,98 @@
+{
+ "mission": {
+  "id": "nv10_09_ca_sau",
+  "title": "Sấu Máy Kênh Xanh [KHÓ, 1-4 người]",
+  "giver": "Chú bảo vệ kênh",
+  "brief": "Dưới kênh đèn xanh có con sấu máy to như xe buýt vừa bò lên.",
+  "start": "walk:S1,SW1,0.55,1",
+  "color": "00E5B0",
+  "reward": 75000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Sấu Máy Kênh Xanh",
+    "at": "walk:S1,SW1,0.62,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "dem",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Sấu con tràn lên bờ kênh!",
+      "mobs": [
+       {
+        "type": "ky_da",
+        "count": 14,
+        "hp": 3,
+        "damage": 1.3,
+        "speed": 1.1,
+        "tint": "50E0C0"
+       }
+      ]
+     },
+     {
+      "say": "Đàn sấu hộ vệ!",
+      "mobs": [
+       {
+        "type": "kaiju_con",
+        "count": 5,
+        "hp": 1.5,
+        "damage": 1.3,
+        "speed": 1.1,
+        "tint": "50E0C0"
+       },
+       {
+        "type": "ky_da",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.3,
+        "speed": 1.1,
+        "tint": "50E0C0"
+       }
+      ]
+     },
+     {
+      "say": "SẤU MÁY KHỔNG LỒ! Coi chừng nó vồ!",
+      "mobs": [
+       {
+        "type": "kaiju_con",
+        "count": 1,
+        "hp": 22,
+        "damage": 1.5,
+        "speed": 1.25,
+        "boss": true,
+        "name": "Sấu Máy",
+        "look": "ky_da",
+        "size": 3.4,
+        "tint": "40E8D0"
+       },
+       {
+        "type": "ky_da",
+        "count": 6,
+        "hp": 3,
+        "damage": 1.3,
+        "speed": 1.1,
+        "tint": "50E0C0"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 1824865,
+   "sha256": "91e36b15b9e9d9212b9a0a5aced5e166f8b1d6ccf09c5d02bb1ababa9750b12c"
+  },
+  {
+   "name": "the.jpg",
+   "size": 223820,
+   "sha256": "1696d3a4deaafb4ac5860c8375098737d7f88b584056f9c5f8ebd856f96ac14c"
+  }
+ ]
+}
