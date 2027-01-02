@@ -1,0 +1,127 @@
+{
+ "mission": {
+  "id": "nv10_10_phuong_hoang",
+  "title": "Hỏa Điểu Đêm Giao Thừa [KHÓ, 1-4 người]",
+  "giver": "Ông đồ phố Tết",
+  "brief": "Pháo hoa vừa nổ thì chim lửa khổng lồ sà xuống phố đèn lồng. Cứu lấy cái Tết!",
+  "start": "walk:R,W1,0.7,1",
+  "color": "FFB000",
+  "reward": 100000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Hỏa Điểu Đêm Giao Thừa",
+    "at": "walk:R,W1,0.77,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "dem",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Tàn lửa hóa quỷ!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 14,
+        "hp": 3,
+        "damage": 1.4,
+        "speed": 1.25,
+        "tint": "FFC040"
+       }
+      ]
+     },
+     {
+      "say": "Rồng con hộ giá!",
+      "mobs": [
+       {
+        "type": "ma_soi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "FFB030"
+       },
+       {
+        "type": "cung_thu",
+        "count": 6,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.1,
+        "tint": "FFB030"
+       }
+      ]
+     },
+     {
+      "say": "Hai cận vệ lửa!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 1,
+        "hp": 5,
+        "damage": 1.4,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Cận Vệ Lửa",
+        "look": "oni_chua",
+        "size": 1.6,
+        "tint": "FFA030"
+       },
+       {
+        "type": "chan_tinh",
+        "count": 1,
+        "hp": 5,
+        "damage": 1.4,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Cận Vệ Tro",
+        "look": "vampire_chua",
+        "size": 1.6,
+        "tint": "FF9050"
+       }
+      ]
+     },
+     {
+      "say": "HỎA ĐIỂU giáng thế!",
+      "mobs": [
+       {
+        "type": "mang_xa",
+        "count": 1,
+        "hp": 45,
+        "damage": 1.6,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Hỏa Điểu",
+        "look": "rong_lua",
+        "size": 4.6,
+        "tint": "FFC830"
+       },
+       {
+        "type": "quy_doi",
+        "count": 8,
+        "hp": 3,
+        "damage": 1.4,
+        "speed": 1.25,
+        "tint": "FFC040"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 2225341,
+   "sha256": "29b8502bdeb7dbc4cf303f25b78b63d82ae10ba57f28b3bcccfd7b35699c0f77"
+  },
+  {
+   "name": "the.jpg",
+   "size": 253204,
+   "sha256": "7a181bd2eebed8601cb491325820c45eb672aa7e170a9770b6ccb87e1f2b2200"
+  }
+ ]
+}
