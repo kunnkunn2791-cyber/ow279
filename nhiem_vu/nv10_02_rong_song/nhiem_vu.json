@@ -1,0 +1,97 @@
+{
+ "mission": {
+  "id": "nv10_02_rong_song",
+  "title": "Rồng Sông Cuộn Bão [KHÓ, 1-4 người]",
+  "giver": "Anh Tư lái đò",
+  "brief": "Bão lớn đổ về, rồng nước quậy dưới chân cầu. Đuổi nó đi trước khi sập cầu!",
+  "start": "walk:R,NE1,0.86,1",
+  "color": "1E90FF",
+  "reward": 70000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Rồng Sông Cuộn Bão",
+    "at": "walk:R,NE1,0.93,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "bao",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Sóng đánh quái nước lên bờ!",
+      "mobs": [
+       {
+        "type": "golem_bien",
+        "count": 6,
+        "hp": 1,
+        "damage": 1.3,
+        "speed": 1.2
+       },
+       {
+        "type": "nhen_con",
+        "count": 10,
+        "hp": 2.5,
+        "damage": 1.3,
+        "speed": 1.2,
+        "tint": "60C0FF"
+       }
+      ]
+     },
+     {
+      "say": "Mãng xà phun nước độc!",
+      "mobs": [
+       {
+        "type": "mang_xa",
+        "count": 8,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.1,
+        "tint": "60C0FF"
+       }
+      ]
+     },
+     {
+      "say": "RỒNG SÔNG ngóc đầu dậy!",
+      "mobs": [
+       {
+        "type": "mang_xa",
+        "count": 1,
+        "hp": 30,
+        "damage": 1.5,
+        "speed": 1.2,
+        "boss": true,
+        "name": "Rồng Sông",
+        "look": "rong_bien",
+        "size": 5,
+        "tint": "70C8FF"
+       },
+       {
+        "type": "nhen_con",
+        "count": 6,
+        "hp": 2.5,
+        "damage": 1.3,
+        "speed": 1.2,
+        "tint": "60C0FF"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 1502528,
+   "sha256": "84f2315de2910741a09aeba04829fd2cb4d9b7291188c8eb5f54a480a3596937"
+  },
+  {
+   "name": "the.jpg",
+   "size": 195258,
+   "sha256": "0b00b016308e4bb0d30d53c143f06411d2df8e8bc96a4ef848aa2917314091af"
+  }
+ ]
+}
