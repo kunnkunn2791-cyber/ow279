@@ -1,8 +1,8 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.55/ThuDauMot-v1.13.55-full.zip",
-                        "sha256":  "4e31204c58b8874c43e806aec632277c5793881138e0aee6604779ccc9dff1f4",
-                        "fileSize":  770549915
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.57/ThuDauMot-v1.13.57-full.zip",
+                        "sha256":  "55997c05c21e1af48272c8eaaf57f40a036b65606c17197cb3a515151de1f57a",
+                        "fileSize":  801575628
                     },
     "patches":  [
                     {
@@ -25,30 +25,37 @@
                         "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.55/ThuDauMot-patch-1.13.54-to-1.13.55.zip",
                         "sha256":  "7eb8ff1ffe74f2d7fbac2f90f3dbbdb968b9edb8ee6fdc107235ac70e326f001",
                         "fileSize":  213950
+                    },
+                    {
+                        "fromVersion":  "1.13.55",
+                        "toVersion":  "1.13.57",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.57/ThuDauMot-patch-1.13.55-to-1.13.57.zip",
+                        "sha256":  "e00ab2fd404dba0ea535e276ace5a8804ac315eb443145693a75ed9cdd9e6d00",
+                        "fileSize":  34815444
                     }
                 ],
     "manualPatches":  [
                           {
-                              "fromVersion":  "1.13.54",
-                              "toVersion":  "1.13.55",
-                              "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.55/GTA-TDM-Patch-1.13.55.exe",
-                              "sha256":  "5990155c7fad77085949c353c8ae862f42bac5297c3a22342143f8bb10ce7e89",
-                              "fileSize":  296430
+                              "fromVersion":  "1.13.55",
+                              "toVersion":  "1.13.57",
+                              "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.57/GTA-TDM-Patch-1.13.57.exe",
+                              "sha256":  "9734a0083c02e50a9fe3f395071eeeac6ef7d2b0e7b9faf6076688e16c14342f",
+                              "fileSize":  34897924
                           }
                       ],
-    "latestVersion":  "1.13.55",
-    "minimumSupportedVersion":  "1.13.55",
-    "protocolVersion":  68,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.55/ThuDauMot-v1.13.55-full.zip",
-    "sha256":  "4e31204c58b8874c43e806aec632277c5793881138e0aee6604779ccc9dff1f4",
-    "fileSize":  770549915,
+    "latestVersion":  "1.13.57",
+    "minimumSupportedVersion":  "1.13.57",
+    "protocolVersion":  69,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.57/ThuDauMot-v1.13.57-full.zip",
+    "sha256":  "55997c05c21e1af48272c8eaaf57f40a036b65606c17197cb3a515151de1f57a",
+    "fileSize":  801575628,
     "releaseNotes":  [
                          "Thêm nhân vật Soái Nhi, mở khóa bằng nhiệm vụ Giải Cứu Soái Nhi",
                          "Thêm 11 nhiệm vụ boss có video mở màn, bấm Esc để bỏ qua",
-                         "Thêm Ngựa Máy cho Jane",
+                         "Thêm Ngựa Máy cho Jane và xe Z1000 Đất Thủ mới",
                          "Thêm NPC quyến rũ bí ẩn ở cà phê KANG",
                          "Tối ưu hóa đồ họa và tốc độ tải game",
                          "Sửa lỗi liên quan đến súng"
                      ],
-    "publishedAt":  "2027-01-02T14:25:31Z"
+    "publishedAt":  "2027-01-02T16:38:15Z"
 }
