@@ -1,0 +1,98 @@
+{
+ "mission": {
+  "id": "nv10_06_quy_mat_na",
+  "title": "Quỷ Lửa Đêm Hội [KHÓ, 1-4 người]",
+  "giver": "Bầu gánh hát bội",
+  "brief": "Đêm diễn hát bội, cái mặt nạ quỷ sống dậy, cao hơn cả rạp!",
+  "start": "walk:W1,W2,0.5,1",
+  "color": "FF6A00",
+  "reward": 70000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Quỷ Lửa Đêm Hội",
+    "at": "walk:W1,W2,0.57,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "dem",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Lửa bén sân khấu, quỷ nhỏ nhảy ra!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 14,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.25,
+        "tint": "FF8030"
+       }
+      ]
+     },
+     {
+      "say": "Âm binh theo hầu!",
+      "mobs": [
+       {
+        "type": "xuong_binh",
+        "count": 10,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "FF8030"
+       },
+       {
+        "type": "phap_su",
+        "count": 4,
+        "hp": 3,
+        "damage": 1.4,
+        "speed": 1.1,
+        "tint": "FF8030"
+       }
+      ]
+     },
+     {
+      "say": "QUỶ LỬA HÁT BỘI xuất hiện!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 1,
+        "hp": 10,
+        "damage": 1.6,
+        "speed": 1.3,
+        "boss": true,
+        "name": "Quỷ Lửa Hát Bội",
+        "look": "oni_chua",
+        "size": 2.5,
+        "tint": "FF7020"
+       },
+       {
+        "type": "quy_doi",
+        "count": 8,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.25,
+        "tint": "FF8030"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 2155426,
+   "sha256": "a2154eac2904adc6cac3f5bab5cc4e1617d7ceb796ab5096664d073474a27ee2"
+  },
+  {
+   "name": "the.jpg",
+   "size": 261381,
+   "sha256": "44dc2b0c415ed9183df4af88cda34c5d36bd7d755f2f6b709d4b1c65fbc3cb03"
+  }
+ ]
+}
