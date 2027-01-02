@@ -1,17 +1,10 @@
 {
     "fullPackage":  {
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/ThuDauMot-v1.13.47-full.zip",
-                        "sha256":  "2886cbc5c997176a2bfb500ddce4e02275b6de55cfe491c25385a4131e915228",
-                        "fileSize":  745600451
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.53/ThuDauMot-v1.13.53-full.zip",
+                        "sha256":  "f551ce949598f137a2faa3c27177b1675c6ef2f01b8aa819b16bb5672b7cadbb",
+                        "fileSize":  760541470
                     },
     "patches":  [
-                    {
-                        "fromVersion":  "1.13.2",
-                        "toVersion":  "1.13.3",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.3/ThuDauMot-patch-1.13.2-to-1.13.3.zip",
-                        "sha256":  "d9c62be23cbe56a5274ced3a8f0010e6e9b11e5fbdda6c15a7d90ff5d40bb202",
-                        "fileSize":  1269634
-                    },
                     {
                         "fromVersion":  "1.13.3",
                         "toVersion":  "1.13.21",
@@ -49,27 +42,21 @@
                     }
                 ],
     "manualPatches":  [
-                          {
-                              "fromVersion":  "1.13.30",
-                              "toVersion":  "1.13.47",
-                              "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/GTA-TDM-Patch-1.13.47.exe",
-                              "sha256":  "db978e523030d132c5e42f99676d440104265cf50c5b9631c4714439d2215bcf",
-                              "fileSize":  108127001
-                          }
+
                       ],
-    "latestVersion":  "1.13.47",
-    "minimumSupportedVersion":  "1.13.47",
-    "protocolVersion":  63,
-    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/ThuDauMot-v1.13.47-full.zip",
-    "sha256":  "2886cbc5c997176a2bfb500ddce4e02275b6de55cfe491c25385a4131e915228",
-    "fileSize":  745600451,
+    "latestVersion":  "1.13.53",
+    "minimumSupportedVersion":  "1.13.53",
+    "protocolVersion":  67,
+    "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.53/ThuDauMot-v1.13.53-full.zip",
+    "sha256":  "f551ce949598f137a2faa3c27177b1675c6ef2f01b8aa819b16bb5672b7cadbb",
+    "fileSize":  760541470,
     "releaseNotes":  [
-                         "Jane tóc tết xanh hai bím dài sau lưng, đổi kiểu tóc trong menu",
-                         "Z1000 xanh lá đen hầm hố, biển số Việt Nam vào cửa hàng xe",
-                         "Nhiệm vụ mới tải trực tiếp, thông báo chơi ngay không cần cập nhật game",
-                         "Quái chạy khắp thành phố, bản đồ chỉ vị trí quái xa",
-                         "Biểu tượng bắn trúng, tâm súng giật và đỏ khi bắn trúng địch",
-                         "Phản chiếu mặt đường ướt mọi thời tiết, đường phố nới rộng thoáng hơn"
+                         "Thêm nhân vật Soái Nhi, mở khóa bằng nhiệm vụ Giải Cứu Soái Nhi",
+                         "Thêm 11 nhiệm vụ boss có video mở màn, bấm Esc để bỏ qua",
+                         "Thêm Ngựa Máy cho Jane",
+                         "Tối ưu hóa đồ họa",
+                         "Sửa lỗi liên quan đến súng",
+                         "Tối ưu hóa tốc độ tải game"
                      ],
-    "publishedAt":  "2027-01-01T14:24:39Z"
+    "publishedAt":  "2027-01-02T13:34:24Z"
 }
