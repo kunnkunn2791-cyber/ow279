@@ -24,6 +24,94 @@
    "sha256": "2dce0356aa85a1b6a35af3524b93439f5ac7d3cb20174e113defddc001c11f85",
    "size": 2482,
    "minVersion": "1.13.47"
+  },
+  {
+   "id": "nv10_01_huyet_nguyet",
+   "title": "Huyết Nguyệt Bên Sông [KHÓ, 1-4 người]",
+   "url": "nv10_01_huyet_nguyet/nhiem_vu.json",
+   "sha256": "4fa1337852450c7e3adcdaafde50f04cf4ae08c6eb75d3a439d6c8e817f520cc",
+   "size": 1591791,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_02_rong_song",
+   "title": "Rồng Sông Cuộn Bão [KHÓ, 1-4 người]",
+   "url": "nv10_02_rong_song/nhiem_vu.json",
+   "sha256": "dad753b5d9d0908c83854ea6a7b535e304f829178d3beb6f05e1c20417902854",
+   "size": 1699934,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_03_nu_hoang_bang",
+   "title": "Nữ Hoàng Băng Giá [KHÓ, 1-4 người]",
+   "url": "nv10_03_nu_hoang_bang/nhiem_vu.json",
+   "sha256": "79b8a5d9df42d705c1a98ef08cb86e1040f71d32939c8a8bfbd35be6beed4baa",
+   "size": 2129889,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_04_quai_xanh",
+   "title": "Quái Xanh Đại Náo Chợ Thủ [KHÓ, 1-4 người]",
+   "url": "nv10_04_quai_xanh/nhiem_vu.json",
+   "sha256": "220833437a8d4e74118a963d07c1bd2a90a2b7a4ce3cf9c1e010e9d0bf3b3402",
+   "size": 2403667,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_05_hydra",
+   "title": "Năm Đầu Rắn Ngã Sáu [KHÓ, 1-4 người]",
+   "url": "nv10_05_hydra/nhiem_vu.json",
+   "sha256": "d47a4e6d097dd877ddf89313365207ba36ead044ad40960d46386f82a545045c",
+   "size": 1737539,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_06_quy_mat_na",
+   "title": "Quỷ Lửa Đêm Hội [KHÓ, 1-4 người]",
+   "url": "nv10_06_quy_mat_na/nhiem_vu.json",
+   "sha256": "e1e950db293c5c85e74d6e91759fd168f06dc8e278aba14e4f1592f1f59bd5a4",
+   "size": 2418976,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_07_robot",
+   "title": "Người Sắt Nổi Loạn [KHÓ, 1-4 người]",
+   "url": "nv10_07_robot/nhiem_vu.json",
+   "sha256": "3ce787d54a62d60ffd8f28c152a3a7abd23a391137b2e1d0a45ce5289077cc95",
+   "size": 1887460,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_08_ma_cay",
+   "title": "Thần Cây Quán Chùa [KHÓ, 1-4 người]",
+   "url": "nv10_08_ma_cay/nhiem_vu.json",
+   "sha256": "f7f5990f04cb18c344c44bcfe2390bb5b34efe87704998b5a66dccb4a3c24759",
+   "size": 1756732,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_09_ca_sau",
+   "title": "Sấu Máy Kênh Xanh [KHÓ, 1-4 người]",
+   "url": "nv10_09_ca_sau/nhiem_vu.json",
+   "sha256": "453c84710d487be3f2796d9c486735112adef2a682a0685d5e74b2031f92be05",
+   "size": 2050812,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_10_phuong_hoang",
+   "title": "Hỏa Điểu Đêm Giao Thừa [KHÓ, 1-4 người]",
+   "url": "nv10_10_phuong_hoang/nhiem_vu.json",
+   "sha256": "d01058b3f70b2dafa5fe501eecd1666fcfd9b50d8bec4f861405e8d7366dc1f2",
+   "size": 2481305,
+   "minVersion": "1.13.53"
+  },
+  {
+   "id": "nv10_11_soai_nhi",
+   "title": "Giải Cứu Soái Nhi [KHÓ, 1-4 người]",
+   "url": "nv10_11_soai_nhi/nhiem_vu.json",
+   "sha256": "b8c368db5b5d123e5e507aaa45616f8bbd947b9665a915e6c46499cd6fdd1dd5",
+   "size": 622936,
+   "minVersion": "1.13.53"
   }
  ]
 }
