@@ -1,0 +1,97 @@
+{
+ "mission": {
+  "id": "nv10_01_huyet_nguyet",
+  "title": "Huyết Nguyệt Bên Sông [KHÓ, 1-4 người]",
+  "giver": "Ông Bảy chài lưới",
+  "brief": "Trăng đỏ lên, sông Bạch Đằng hóa máu. Có thứ gì khổng lồ đang bò lên bờ!",
+  "start": "walk:R,NE1,0.62,1",
+  "color": "8B0000",
+  "reward": 60000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Huyết Nguyệt Bên Sông",
+    "at": "walk:R,NE1,0.69,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "mau",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Nước sông đỏ lòm, quái máu bò lên!",
+      "mobs": [
+       {
+        "type": "quy_doi",
+        "count": 12,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "FF4030"
+       }
+      ]
+     },
+     {
+      "say": "Bầy sói máu đánh hơi thấy người!",
+      "mobs": [
+       {
+        "type": "ma_soi",
+        "count": 8,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "FF4030"
+       },
+       {
+        "type": "ma_ca_rong",
+        "count": 4,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "CỰ THẦN MÁU trồi lên khỏi sông!",
+      "mobs": [
+       {
+        "type": "chan_tinh",
+        "count": 1,
+        "hp": 9,
+        "damage": 1.5,
+        "speed": 1.25,
+        "boss": true,
+        "name": "Cự Thần Huyết Nguyệt",
+        "look": "chan_tinh",
+        "size": 2.7,
+        "tint": "FF2818"
+       },
+       {
+        "type": "quy_doi",
+        "count": 6,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "FF4030"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 1422859,
+   "sha256": "2747f498b2a3ad9cd408b5cd77ab7de263ea35cc6c741524d9bff92fc93f2539"
+  },
+  {
+   "name": "the.jpg",
+   "size": 166725,
+   "sha256": "7c600608c5223cb1248e91e68d5949e052a1eb596a32f92429c999923c960028"
+  }
+ ]
+}
