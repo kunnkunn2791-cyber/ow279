@@ -1,0 +1,97 @@
+{
+ "mission": {
+  "id": "nv10_08_ma_cay",
+  "title": "Thần Cây Quán Chùa [KHÓ, 1-4 người]",
+  "giver": "Bà chủ quán nước",
+  "brief": "Sương mù phủ quán vắng, gốc cổ thụ nhổ rễ đứng dậy đi kiếm người.",
+  "start": "walk:R,NW1,0.6,1",
+  "color": "556B2F",
+  "reward": 70000000,
+  "image": "the.jpg",
+  "intro": "mo_man.mp4",
+  "thanks": "Đất Thủ yên rồi, cảm ơn nghen!",
+  "steps": [
+   {
+    "kind": "Swarm",
+    "objective": "Thần Cây Quán Chùa",
+    "at": "walk:R,NW1,0.67,1",
+    "radius": 3,
+    "say": "Tới chỗ đánh dấu là nó ra. Gục thì nhận lại, đánh tiếp từ đợt đang dở.",
+    "sky": "suong",
+    "regen": 6,
+    "waves": [
+     {
+      "say": "Rễ cây hóa quỷ!",
+      "mobs": [
+       {
+        "type": "nhen_con",
+        "count": 12,
+        "hp": 2.5,
+        "damage": 1.3,
+        "speed": 1.2,
+        "tint": "90A050"
+       }
+      ]
+     },
+     {
+      "say": "Oan hồn trong sương!",
+      "mobs": [
+       {
+        "type": "ma_nu",
+        "count": 10,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.2,
+        "tint": "A0C080"
+       },
+       {
+        "type": "ma_soi",
+        "count": 5,
+        "hp": 2.5,
+        "damage": 1.4,
+        "speed": 1.2
+       }
+      ]
+     },
+     {
+      "say": "THẦN CÂY CỔ THỤ chuyển mình!",
+      "mobs": [
+       {
+        "type": "golem_bien",
+        "count": 1,
+        "hp": 15,
+        "damage": 1.6,
+        "speed": 1.25,
+        "boss": true,
+        "name": "Thần Cây Cổ Thụ",
+        "look": "nguoi_da",
+        "size": 3,
+        "tint": "8A7A38"
+       },
+       {
+        "type": "nhen_con",
+        "count": 8,
+        "hp": 2.5,
+        "damage": 1.3,
+        "speed": 1.2,
+        "tint": "90A050"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "files": [
+  {
+   "name": "mo_man.mp4",
+   "size": 1540521,
+   "sha256": "b5fdff0e51b6e06d3d6f98564e1238326b5284dc9a5bf47de519b4ae5bcddf2d"
+  },
+  {
+   "name": "the.jpg",
+   "size": 214080,
+   "sha256": "17d09936958bdc4664023c97afe16bb76edd3a2f2e18ff8b097627d1841c74a8"
+  }
+ ]
+}
