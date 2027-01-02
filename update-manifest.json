@@ -6,43 +6,21 @@
                     },
     "patches":  [
                     {
-                        "fromVersion":  "1.13.3",
-                        "toVersion":  "1.13.21",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.21/ThuDauMot-patch-1.13.3-to-1.13.21.zip",
-                        "sha256":  "507a2f4102211a5dd77409f95319a96933d3b96235e782d2af0ce96811b4b1c9",
-                        "fileSize":  26653649
-                    },
-                    {
-                        "fromVersion":  "1.13.21",
-                        "toVersion":  "1.13.22",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.22/ThuDauMot-patch-1.13.21-to-1.13.22.zip",
-                        "sha256":  "eb6491c52cb118138ad868bfdca70a4364282585f2599e1cff76e15cff9f6ac3",
-                        "fileSize":  42947471
-                    },
-                    {
-                        "fromVersion":  "1.13.22",
-                        "toVersion":  "1.13.29",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.29/ThuDauMot-patch-1.13.22-to-1.13.29.zip",
-                        "sha256":  "7adf831b2c948c4309688a3a522c0b1a633cc77fbc6d2e9598be888ac2d3f60b",
-                        "fileSize":  35544033
-                    },
-                    {
-                        "fromVersion":  "1.13.29",
-                        "toVersion":  "1.13.30",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.30/ThuDauMot-patch-1.13.29-to-1.13.30.zip",
-                        "sha256":  "d9890f7bacea5989dec672f21b1db696c1788fa9f8c0cf4c83afd593ec9b8a5a",
-                        "fileSize":  4849512
-                    },
-                    {
-                        "fromVersion":  "1.13.30",
-                        "toVersion":  "1.13.47",
-                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.47/ThuDauMot-patch-1.13.30-to-1.13.47.zip",
-                        "sha256":  "2bec637d0e3bc9b8673219b08666e8fdc0bb2db460505fa96e4a14425a328b6f",
-                        "fileSize":  108044521
+                        "fromVersion":  "1.13.47",
+                        "toVersion":  "1.13.53",
+                        "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.53/ThuDauMot-patch-1.13.47-to-1.13.53.zip",
+                        "sha256":  "f2e52b409b5d706b14569d4f078d6036aacee80d433cf2f8b486adc1764d3b14",
+                        "fileSize":  17227963
                     }
                 ],
     "manualPatches":  [
-
+                          {
+                              "fromVersion":  "1.13.47",
+                              "toVersion":  "1.13.53",
+                              "downloadUrl":  "https://github.com/kunnkunn2791-cyber/ow279/releases/download/v1.13.53/GTA-TDM-Patch-1.13.53.exe",
+                              "sha256":  "1745e57c231cc65d7dd34518c6dcb0203de77f8fd6843c9d76803005cfb55819",
+                              "fileSize":  17310443
+                          }
                       ],
     "latestVersion":  "1.13.53",
     "minimumSupportedVersion":  "1.13.53",
